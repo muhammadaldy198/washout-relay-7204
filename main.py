@@ -26,7 +26,7 @@ import makefun_bars
 
 # Core probe weights, liquid names first; gross is scaled separately.
 CORE = {"SOL": 0.30, "WETH": 0.25, "JITOSOL": 0.20, "RAY": 0.25}
-CORE_GROSS = 0.14
+CORE_GROSS = 0.0   # idle cash until capitulation or confirmed uptrend
 CORE_CHECK = 12          # regime is re-read every 12 bars
 CORE_EXIT_B12 = -0.005   # cut the small core fast when the basket sours
 UP_B12 = 0.004           # scale up only on a confirmed basket uptrend
@@ -36,8 +36,8 @@ BRAKE = 0.12             # equity drawdown brake, guardrail is 0.25
 STOP = 0.06              # per-position hard stop
 TAKE = 0.04              # trailing take-profit arms above this gain
 TRAIL = 0.025             # ... and exits this far under the position peak
-MAX_HOLD = 24            # deep-capitulation reclaim is a one-day trade
-WASH_MIN = 0.08          # only deep capitulation: 8% under the 24h high
+MAX_HOLD = 36            # extreme-capitulation reclaim runs 1-2 days
+WASH_MIN = 0.10          # only extreme capitulation: 10% under the 24h high
 SLOT = 0.25              # full-size slot at the 25% weight cap
 MAX_POS = 4
 
